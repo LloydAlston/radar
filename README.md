@@ -1,4 +1,4 @@
-# radar-point-cloud-vae
+# Radar-point-cloud-vae
 
 Synthetic automotive radar point cloud generation using a β-Variational Autoencoder (β-VAE).
 
